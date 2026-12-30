@@ -2,7 +2,6 @@
 
 A one-page personal portfolio for **Supriya T S**, Full Stack Developer (final-year CSE, APS College of Engineering, Bengaluru).
 
-**Live site:** https://supriyats123.github.io/supriyats_portfolio/
 
 ## What's on the page
 - **Hero:** name, role, and buttons for My Work, Resume and Get in touch
